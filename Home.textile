@@ -22,6 +22,7 @@ Main Features
 9) Fog
 10) Depth Shadows
 11) Shader based picking
+12) LOD
 
 Planed additions(pending no technical walls), not nessasarly in this order
 1) Environment mapping
@@ -30,6 +31,5 @@ Planed additions(pending no technical walls), not nessasarly in this order
 4) Portals
 5) Collada Animations
 6) Physics
-7) LOD
-8) Culling
+7) Culling
 + Much more!
